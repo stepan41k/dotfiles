@@ -35,6 +35,7 @@ focus-follows-mouse = false
 # --- Shortcuts ---
 keybind = super+t=new_tab
 keybind = super+shift+c=close_tab
+keybind = ctrl+w=text:cd /home/stepan41k/Documents/workspace\n
 
 # --- Splits ---
 keybind = super+z=new_split:right
